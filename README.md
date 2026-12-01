@@ -85,7 +85,7 @@ public class BankingSystem {
         } while (choice != 4);
 
     }
-}
+   }
 
 
 Task
@@ -93,50 +93,7 @@ Task
 Review the code and identify at least 10 issues.
 
 Use the following guide:
-
-Category
-
-What to examine
-
-Naming conventions
-
-Variables and methods
-
-Code formatting
-
-Indentation and organization
-
-Logical errors
-
-Incorrect transaction behavior
-
-Input validation
-
-Invalid deposit and withdrawal amounts
-
-Exception handling
-
-Unexpected user input
-
-Encapsulation
-
-Access to account information
-
-Security
-
-Protection of sensitive account data
-
-Maintainability
-
-Reusability and code organization
-
-Software reliability
-
-Preventing invalid account states
-
-Testing
-
-Missing test cases
+[View table in canvas activity tab]
 
 Students must document their findings before making corrections.
 
