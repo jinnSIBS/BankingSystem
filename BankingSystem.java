@@ -1,9 +1,7 @@
 import java.math.BigDecimal;
 import java.util.Scanner;
 
-
 //console interface for interacting with an Account.
-
 public class BankingSystem {
 
     private static final int MENU_DISPLAY = 1;
